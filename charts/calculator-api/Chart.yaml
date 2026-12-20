@@ -3,6 +3,6 @@ name: calculator-api
 description: Веб-сервіс калькулятора
 type: application
 # версія чарту
-version: 0.1.0
+version: 1.0.1
 # версія застосунку, який він розгортає
-appVersion: 1.0.0
+appVersion: 1.0.1
