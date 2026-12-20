@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   calculator-api:
   - apiVersion: v2
+    appVersion: 1.0.2
+    created: "2026-12-20T10:28:49.697708792Z"
+    description: Веб-сервіс калькулятора
+    digest: bf8f3ec4a345543a52ae990a9e65b741683be55203d775c1f0c0a6d75cc3c5ba
+    name: calculator-api
+    type: application
+    urls:
+    - https://github.com/I-talisman/calculator-charts/releases/download/calculator-api-1.0.2/calculator-api-1.0.2.tgz
+    version: 1.0.2
+  - apiVersion: v2
     appVersion: 1.0.1
     created: "2026-12-20T10:25:09.840244332Z"
     description: Веб-сервіс калькулятора
@@ -21,4 +31,4 @@ entries:
     urls:
     - https://github.com/I-talisman/calculator-charts/releases/download/calculator-api-0.1.0/calculator-api-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-20T10:25:09.840250097Z"
+generated: "2026-12-20T10:28:49.697719709Z"
